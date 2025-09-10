@@ -1,0 +1,138 @@
+html body {
+  font-family: Roboto, sans-serif, arial;
+  scroll-behavior: smooth;
+}
+
+.title {
+  color: #292929;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.nav-tags {
+  color: #000000cf;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.banner-left {
+  margin-top: 30%;
+}
+
+.banner-left h2 {
+  color: #292929;
+  font-size: 60px;
+  font-weight: 700;
+}
+
+.head-bottom {
+  height: 3px;
+  width: 140px;
+  margin-bottom: 9px;
+  margin-top: 0px;
+  display: inline-block;
+  background-color: #ea4020;
+}
+
+.banner-left h3 {
+  color: #292929;
+  font-weight: 600;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.typing {
+  position: relative;
+  width: fit-content;
+  padding-right: 20px;
+}
+
+.typing::after {
+  content: "|";
+  background: #fff;
+  position: absolute;
+  right: 0;
+  width: 100%;
+  color: #000000;
+  animation: typing 6s steps(22) infinite, caret 1s infinite;
+}
+
+@-webkit-keyframes typing {
+  to {
+    width: 0;
+  }
+}
+
+@keyframes typing {
+  to {
+    width: 0;
+  }
+}
+
+@-webkit-keyframes caret {
+  50% {
+    color: transparent;
+  }
+}
+
+@keyframes caret {
+  50% {
+    color: transparent;
+  }
+}
+
+.banner-p {
+  font-size: 16px;
+  line-height: 30px;
+  color: #607d8b;
+}
+
+.call-to-action button {
+  background-color: #ea4020;
+}
+
+.banner-top {
+  padding: 40px;
+  margin-top: 80px;
+}
+.banner-img {
+  border-radius: 50% 50% 0% 50%;
+  border: 15px solid #292929 !important; 
+}
+ 
+
+.banner-top:before {
+  content: "";
+  background-image: url(../images/dots.jpg);
+  position: absolute;
+  top: 0;
+  left: -40px;
+  right: 0;
+  bottom: 0;
+  background-position: left;
+  background-size: cover;
+  animation-name: rotate;
+  animation-duration: 80s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(-360deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.banner-top:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  top: 0;
+  left: 0;
+  width: 200vw;
+  border: 20px solid #ea4020;
+  border-radius: 310px;
+  background: #fff;
+}
